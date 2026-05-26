@@ -1,0 +1,38 @@
+﻿
+<Window x:Class="WpfIntro.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Generador de Personajes" Height="700" Width="450">
+    <ScrollViewer>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Personaje de 31 minutos:"/>
+            <TextBox x:Name="txtPersonaje"/>
+            <TextBlock Text="Clase:"/>
+
+            <ComboBox x:Name="cmbClase">
+
+                <ComboBoxItem Content="Conejo"/>
+                <ComboBoxItem Content="Mago"/>
+                <ComboBoxItem Content="Perro"/>
+
+            </ComboBox>
+
+            <CheckBox x:Name="chkGuitarra"
+                      Content="Guitarra"/>
+
+            <CheckBox x:Name="chkExplosion"
+                      Content="Explosión"/>
+
+            <CheckBox x:Name="chkReportear"
+                      Content="Reportear"/>
+
+            <Button Content="Generar"
+                    Click="BtnGenerar_Click"/>
+
+            <Image x:Name="imgPersonaje"
+                   Width="250"
+                   Height="250"/>
+
+            <TextBlock x:Name="txtResultado"/>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
