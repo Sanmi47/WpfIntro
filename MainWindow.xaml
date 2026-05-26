@@ -3,17 +3,19 @@
     <ScrollViewer>
         <StackPanel Margin="20">
 
-            <TextBlock Text="Personaje de 31 minutos:"/>
-            <TextBox x:Name="txtPersonaje"/>
-            <TextBlock Text="Clase:"/>
+            <TextBlock Text="Personaje de 31 minutos:" FontWeight="Bold"/>
+            <TextBox x:Name="txtPersonaje" FontWeight="Bold"/>
+            <TextBlock Text="Clase:" FontWeight="Bold"/>
 
             <ComboBox x:Name="cmbClase">
 
-                <ComboBoxItem Content="Conejo"/>
-                <ComboBoxItem Content="Mago"/>
-                <ComboBoxItem Content="Perro"/>
+                <ComboBoxItem Content="Conejo" Foreground="Red"/>
+                <ComboBoxItem Content="Mago" Foreground="Brown"/>
+                <ComboBoxItem Content="Perro" Foreground="Gray"/>
 
             </ComboBox>
+
+            <TextBlock Text="Habilidades:" FontWeight="Bold"/>
 
             <CheckBox x:Name="chkGuitarra"
                       Content="Guitarra"/>
@@ -25,6 +27,8 @@
                       Content="Reportear"/>
 
             <Button Content="Generar"
+                    Background="Black"
+                    Foreground="White"
                     Click="BtnGenerar_Click"/>
 
             <Image x:Name="imgPersonaje"
